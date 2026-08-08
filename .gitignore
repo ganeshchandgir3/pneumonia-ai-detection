@@ -1,0 +1,29 @@
+# Environment variables and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+/venv/
+.venv/
+env/
+
+# Flask / local instance
+instance/
+
+# Uploaded/generated files
+static/uploads/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
